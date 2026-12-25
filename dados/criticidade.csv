@@ -1,17 +1,21 @@
 municipio,local,marcacoes,eventos,fontes,lista_oficial,ocorrencia,datas,nivel_sugerido,nivel_conferido
-Belo Horizonte,"Avenida Francisco Sá, Belo Horizonte",5,2,3,FALSE,TRUE,2025-09-26; 2026-03-06; 2026-03-07,1 recorrente,1 recorrente
-Belo Horizonte,"Avenida Bernardo Vasconcelos, Belo Horizonte",3,2,2,FALSE,TRUE,2025-09-26; 2025-12-13,1 recorrente,1 recorrente
-Belo Horizonte,"Avenida Cristiano Machado, Belo Horizonte",2,2,2,FALSE,TRUE,2024-10-01; 2026-03-21,1 recorrente,1 recorrente
-Belo Horizonte,"Avenida Prudente de Morais, Belo Horizonte",2,2,2,FALSE,TRUE,2024-03-07; 2026-11-20,1 recorrente,1 recorrente
+Belo Horizonte,"Avenida Cristiano Machado, Belo Horizonte",3,3,3,FALSE,TRUE,2024-10-01; 2026-03-21; 2026-12-13,1 recorrente,1 recorrente
+Belo Horizonte,"Avenida Prudente de Morais, Belo Horizonte",3,3,3,FALSE,TRUE,2024-03-07; 2024-10-10; 2026-11-20,1 recorrente,1 recorrente
+Belo Horizonte,"Avenida Francisco Sá, Belo Horizonte",6,2,4,FALSE,TRUE,2025-09-26; 2026-03-06; 2026-03-07,1 recorrente,1 recorrente
+Belo Horizonte,"Avenida Bernardo Vasconcelos, Belo Horizonte",4,2,2,FALSE,TRUE,2025-09-26; 2025-12-13,1 recorrente,1 recorrente
+Belo Horizonte,"Avenida Teresa Cristina, Belo Horizonte",2,2,2,FALSE,TRUE,2024-10-01; 2025-01-16,1 recorrente,3 uma fonte
+Belo Horizonte,"Buritis, Belo Horizonte",2,2,2,FALSE,TRUE,2026-02-28; 2026-11-26,1 recorrente,so automatico
 Nova Lima,"Honório Bicalho, Nova Lima",2,2,2,FALSE,TRUE,2026-01-07; 2026-03-26,1 recorrente,1 recorrente
 Ibirité,"Jardim das Rosas, Ibirité",3,2,2,FALSE,TRUE,2024-12-25; 2025-04-01,1 recorrente,1 recorrente
 Raposos,"Matadouro, Raposos",2,2,2,FALSE,TRUE,2022-01-08; 2026-03-13,1 recorrente,1 recorrente
 Vespasiano,"Morro Alto, Vespasiano",3,2,2,FALSE,TRUE,2025-01-29; 2026-12-01,1 recorrente,1 recorrente
 Rio Acima,"Rua Aninha Marçal, 282 (Casa de Saúde Pedro Giannetti), Rio Acima",2,2,2,FALSE,TRUE,2024-07-01; 2026-11-26,1 recorrente,1 recorrente
 Vespasiano,"Rua Francisco Lima, Vespasiano",2,2,2,FALSE,TRUE,2026-11-20; 2026-11-25,1 recorrente,1 recorrente
+Belo Horizonte,"São Francisco, Belo Horizonte",2,2,2,FALSE,TRUE,2025-12-19; 2026-12-20,1 recorrente,3 uma fonte
 Raposos,"Vila Bela, Raposos",2,2,2,FALSE,TRUE,2022-01-08; 2026-03-13,1 recorrente,1 recorrente
-Belo Horizonte,"Avenida Silviano Brandão, Belo Horizonte",3,1,2,FALSE,TRUE,2026-03-21; 2026-03-22,2 confirmado,2 confirmado
-Sabará,"Borba Gato, Sabará",4,1,2,FALSE,TRUE,2026-11-16; 2026-11-17,2 confirmado,2 confirmado
+Belo Horizonte,"Avenida Mem de Sá, Belo Horizonte",2,1,2,FALSE,TRUE,2026-03-21,2 confirmado,3 uma fonte
+Belo Horizonte,"Avenida Silviano Brandão, Belo Horizonte",4,1,2,FALSE,TRUE,2026-03-21; 2026-03-22,2 confirmado,2 confirmado
+Sabará,"Borba Gato, Sabará",6,1,2,FALSE,TRUE,2026-11-16; 2026-11-17,2 confirmado,2 confirmado
 Brumadinho,"Centro, Brumadinho",2,0,2,TRUE,FALSE,,2 confirmado,2 confirmado
 Brumadinho,"Pires, Brumadinho",2,0,2,TRUE,FALSE,,2 confirmado,2 confirmado
 Brumadinho,"Progresso II, Brumadinho",2,0,2,TRUE,FALSE,,2 confirmado,2 confirmado
@@ -30,28 +34,27 @@ Esmeraldas,"Avenida Brasília, Esmeraldas",1,1,1,FALSE,TRUE,2026-10-05,3 uma fon
 Belo Horizonte,"Avenida Cristiano Machado com Avenida Sebastião de Brito e Avenida Risoleta Neves, Belo Horizonte",1,1,1,FALSE,TRUE,2025-09-26,3 uma fonte,3 uma fonte
 Juatuba,"Avenida das Indústrias, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
 Contagem,"Avenida Firmo de Matos com Avenida David Sarnoff, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
-Contagem,"Avenida Firmo de Matos, Contagem",2,1,1,FALSE,TRUE,2023-12-31,3 uma fonte,3 uma fonte
+Contagem,"Avenida Firmo de Matos, Contagem",3,1,1,FALSE,TRUE,2023-12-31,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Francisco Delfino Xavier com Avenida Agenor Nonato, Belo Horizonte",1,1,1,FALSE,TRUE,2026-02-27,3 uma fonte,3 uma fonte
-Contagem,"Avenida Francisco Firmo de Matos, Contagem",2,1,1,FALSE,TRUE,2023-12-31,3 uma fonte,3 uma fonte
+Contagem,"Avenida Francisco Firmo de Matos, Contagem",3,1,1,FALSE,TRUE,2023-12-31,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Heráclito Mourão Miranda, Belo Horizonte",1,1,1,FALSE,TRUE,2025-09-26,3 uma fonte,3 uma fonte
 Contagem,"Avenida João Gomes Cardoso com Avenida Fernão Dias, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
 Contagem,"Avenida João Gomes Cardoso com Avenida Severino Ballesteros, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
 Juatuba,"Avenida Juscelino Kubitschek, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
 Betim,"Avenida Manhuaçu, Betim",1,1,1,FALSE,TRUE,2025-12-02,3 uma fonte,3 uma fonte
-Belo Horizonte,"Avenida Mem de Sá, Belo Horizonte",1,1,1,FALSE,TRUE,2026-03-21,3 uma fonte,3 uma fonte
 Matozinhos,"Avenida Minas Gerais, Matozinhos",1,1,1,FALSE,TRUE,2026-12-19,3 uma fonte,3 uma fonte
 Sabará,"Avenida Prefeito Vitor Fantini, Sabará",1,1,1,FALSE,TRUE,2020-01-26,3 uma fonte,3 uma fonte
 Contagem,"Avenida Presidente Castelo Branco com Avenida Sideral, Contagem",1,1,1,FALSE,TRUE,2023-08-26,3 uma fonte,3 uma fonte
 Contagem,"Avenida Presidente Castelo Branco com Rua Luminosa, Contagem",1,1,1,FALSE,TRUE,2023-08-26,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Presidente Juscelino Kubitschek, Belo Horizonte",1,1,1,FALSE,TRUE,2026-12-20,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Professor Clóvis Salgado, Belo Horizonte",1,1,1,FALSE,TRUE,2024-10-01,3 uma fonte,3 uma fonte
+Belo Horizonte,"Avenida Sebastião de Brito, Belo Horizonte",1,1,1,FALSE,TRUE,2024-12-03,3 uma fonte,so automatico
 Contagem,"Avenida Severino Ballesteros com Alameda dos Rouxinóis, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Silva Lobo com Rua Platina, Belo Horizonte",1,1,1,FALSE,TRUE,2025-09-26,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Silva Lobo, Belo Horizonte",1,1,1,FALSE,TRUE,2026-12-20,3 uma fonte,3 uma fonte
 Contagem,"Avenida Teleférico com Avenida Pio XII, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
 Contagem,"Avenida Teresa Cristina com Avenida Luminosa, Contagem",1,1,1,FALSE,TRUE,2023-08-26,3 uma fonte,3 uma fonte
 Contagem,"Avenida Teresa Cristina com Rua José Bicalho, Contagem",1,1,1,FALSE,TRUE,2023-08-26,3 uma fonte,3 uma fonte
-Belo Horizonte,"Avenida Teresa Cristina, Belo Horizonte",1,1,1,FALSE,TRUE,2024-10-01,3 uma fonte,3 uma fonte
 Belo Horizonte,"Avenida Tereza Cristina (Vila Maracas), Belo Horizonte",1,1,1,FALSE,TRUE,2025-09-26,3 uma fonte,3 uma fonte
 Santa Luzia,"Avenida Tereza Lourenço Rodrigues, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
 Contagem,"Avenida Tiradentes com Rua Felipe dos Santos, Contagem",1,1,1,FALSE,TRUE,2025-02-07,3 uma fonte,3 uma fonte
@@ -77,13 +80,17 @@ Vespasiano,"Centro, Vespasiano",1,1,1,FALSE,TRUE,2026-11-29,3 uma fonte,3 uma fo
 Jaboticatubas,"Córrego na região central entre Parque de Exposições e Córrego São José, Jaboticatubas",1,1,1,TRUE,FALSE,2026-04-14,3 uma fonte,3 uma fonte
 Rio Acima,"Cortesia, Rio Acima",1,1,1,FALSE,TRUE,2022-01-08,3 uma fonte,3 uma fonte
 Santa Luzia,"Cristina, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
+Contagem,"de Contagem, Contagem",1,1,1,FALSE,TRUE,2025-12-18,3 uma fonte,so automatico
+Sabará,"de Sabará, Sabará",1,1,1,FALSE,TRUE,2026-01-23,3 uma fonte,so automatico
 Contagem,"Eldorado, Contagem",1,1,1,FALSE,TRUE,2025-03-24,3 uma fonte,3 uma fonte
 Contagem,"Elevado da Avenida General David Sarnoff / Avenida Tito Fulgêncio, Contagem",1,1,1,FALSE,TRUE,2023-08-26,3 uma fonte,3 uma fonte
 São Joaquim de Bicas,"Fernando Costa, São Joaquim de Bicas",1,1,1,FALSE,TRUE,2025-01-29,3 uma fonte,3 uma fonte
+Belo Horizonte,"Floresta, Belo Horizonte",1,1,1,FALSE,TRUE,2024-04-02,3 uma fonte,so automatico
 Lagoa Santa,"Francisco Pereira, Lagoa Santa",1,1,1,FALSE,TRUE,2026-12-20,3 uma fonte,3 uma fonte
 Vespasiano,"Jardim da Glória, Vespasiano",1,1,1,FALSE,TRUE,2025-01-29,3 uma fonte,3 uma fonte
 Ibirité,"Jardim das Oliveiras, Ibirité",1,1,1,FALSE,TRUE,2025-04-01,3 uma fonte,3 uma fonte
-Contagem,"Jardim Laguna, Contagem",1,1,1,FALSE,TRUE,2024-12-23,3 uma fonte,3 uma fonte
+Contagem,"Jardim Laguna, Contagem",2,1,1,FALSE,TRUE,2024-12-23,3 uma fonte,3 uma fonte
+Belo Horizonte,"João Pinheiro, Belo Horizonte",1,1,1,FALSE,TRUE,2025-03-23,3 uma fonte,so automatico
 Rio Acima,"Labareda, Rio Acima",1,1,1,FALSE,TRUE,2022-01-08,3 uma fonte,3 uma fonte
 Ibirité,Lagoa da Petrobras (Refinaria Gabriel Passos,1,1,1,FALSE,TRUE,2026-03-17,3 uma fonte,3 uma fonte
 Nova Lima,"Macacos, Nova Lima",1,1,1,FALSE,TRUE,2026-01-07,3 uma fonte,3 uma fonte
@@ -111,7 +118,7 @@ Lagoa Santa,"Ponte sobre o Córrego Bebedouro, Rua João Pereira, Lagoa Santa",1
 Brumadinho,"Rodovia JK, Brumadinho",1,1,1,FALSE,TRUE,2026-03-12,3 uma fonte,3 uma fonte
 Jaboticatubas,"Rodovia MG-020 próximo ao acesso à Comunidade do Bamburral, Jaboticatubas",1,1,1,TRUE,FALSE,2026-11-11,3 uma fonte,3 uma fonte
 Rio Acima,"Rosário, Rio Acima",1,1,1,FALSE,TRUE,2022-01-08,3 uma fonte,3 uma fonte
-Sabará,"Rosário, Sabará",2,1,1,FALSE,TRUE,2026-11-14,3 uma fonte,3 uma fonte
+Sabará,"Rosário, Sabará",3,1,1,FALSE,TRUE,2026-11-14,3 uma fonte,3 uma fonte
 Santa Luzia,"Rua 02, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
 Santa Luzia,"Rua 10, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
 Vespasiano,"Rua 17, Vespasiano",1,1,1,FALSE,TRUE,2026-11-19,3 uma fonte,3 uma fonte
@@ -138,6 +145,7 @@ Jaboticatubas,"Rua das Azaleias nº 61, Jaboticatubas",1,1,1,TRUE,FALSE,2026-10-
 Sabará,"Rua das Laranjeiras, Sabará",1,1,1,FALSE,TRUE,2020-01-26,3 uma fonte,3 uma fonte
 Capim Branco,"Rua de acesso ao Bairro Boa Vista, em frente ao campo do Pingo de Ouro, Capim Branco",1,1,1,TRUE,FALSE,2025-07-23,3 uma fonte,3 uma fonte
 Vespasiano,"Rua Dezessete com Rua Dezenove, Vespasiano",1,1,1,FALSE,TRUE,2026-11-05,3 uma fonte,3 uma fonte
+Belo Horizonte,"Rua Diamantina, Belo Horizonte",1,1,1,FALSE,TRUE,2026-03-15,3 uma fonte,so automatico
 Sabará,"Rua Diamantina, Sabará",1,1,1,FALSE,TRUE,2026-03-15,3 uma fonte,3 uma fonte
 Rio Acima,"Rua do Pastinho, Rio Acima",1,1,1,FALSE,TRUE,2024-07-01,3 uma fonte,3 uma fonte
 Jaboticatubas,"Rua Dom Carlos, Jaboticatubas",1,1,1,FALSE,TRUE,2026-11-20,3 uma fonte,3 uma fonte
@@ -166,6 +174,7 @@ Santa Luzia,"Rua Juventino Dias Teixeira, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-
 Capim Branco,"Rua Kalli Marad, Capim Branco",1,1,1,TRUE,FALSE,2025-07-23,3 uma fonte,3 uma fonte
 Juatuba,"Rua Leda Marinho Ferreira Pinto, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
 Pedro Leopoldo,"Rua Lourival Maria da Conceição, Pedro Leopoldo",1,1,1,FALSE,TRUE,2026-11-01,3 uma fonte,3 uma fonte
+Pedro Leopoldo,"Rua Magno Claret, Pedro Leopoldo",1,1,1,FALSE,TRUE,2026-10-05,3 uma fonte,so automatico
 Santa Luzia,"Rua Manoel Felix Homem, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
 Juatuba,"Rua Marcelino Silva Liboeiro, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
 Juatuba,"Rua Maria Magesty, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
@@ -206,18 +215,18 @@ Sabará,"Rua Sétimo de Paula Rocha, Sabará",1,1,1,FALSE,TRUE,2020-01-26,3 uma 
 Pedro Leopoldo,"Rua Suzana Passos, Pedro Leopoldo",1,1,1,FALSE,TRUE,2026-07-29,3 uma fonte,so automatico
 Santa Luzia,"Rua Tapaberaba, Santa Luzia",1,1,1,FALSE,TRUE,2020-01-24,3 uma fonte,3 uma fonte
 Juatuba,"Rua Theofilo Andrade, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
+Santa Luzia,"Rua Tropical, Santa Luzia",1,1,1,FALSE,TRUE,2025-11-06,3 uma fonte,so automatico
 Rio Acima,"Rua Vinte e Oito de Dezembro, Rio Acima",1,1,1,FALSE,TRUE,2024-07-01,3 uma fonte,3 uma fonte
 Juatuba,"Rua Wenzel Huber, Juatuba",1,1,1,FALSE,TRUE,2023-12-08,3 uma fonte,3 uma fonte
 Brumadinho,"Salgado Filho, Brumadinho",1,1,1,FALSE,TRUE,2025-06-03,3 uma fonte,3 uma fonte
 Nova Lima,"Santa Rita, Nova Lima",1,1,1,FALSE,TRUE,2026-01-07,3 uma fonte,3 uma fonte
 Sarzedo,"Santa Rita, Sarzedo",1,1,1,FALSE,TRUE,2026-03-13,3 uma fonte,3 uma fonte
 Ribeirão das Neves,"Santinho, Ribeirão das Neves",1,1,1,FALSE,TRUE,2026-09-25,3 uma fonte,3 uma fonte
-Belo Horizonte,"São Francisco, Belo Horizonte",1,1,1,FALSE,TRUE,2026-12-20,3 uma fonte,3 uma fonte
 Sabará,"São Francisco, Sabará",2,1,1,FALSE,TRUE,2025-12-19,3 uma fonte,3 uma fonte
 ,"São Geraldo, Sete Lagoas",1,1,1,FALSE,TRUE,2026-03-10,3 uma fonte,3 uma fonte
 Esmeraldas,"São Pedro, Esmeraldas",1,1,1,FALSE,TRUE,2026-12-17,3 uma fonte,3 uma fonte
 Brumadinho,"Túnel da BR-040, Brumadinho",1,1,1,FALSE,TRUE,2026-11-16,3 uma fonte,3 uma fonte
-Belo Horizonte,"Tupi, Belo Horizonte",1,1,1,FALSE,TRUE,2026-01-14,3 uma fonte,3 uma fonte
+Belo Horizonte,"Tupi, Belo Horizonte",2,1,1,FALSE,TRUE,2026-01-14,3 uma fonte,3 uma fonte
 Capim Branco,"Várzea do Açude, Capim Branco",1,1,1,FALSE,TRUE,2026-12-20,3 uma fonte,3 uma fonte
 Betim,"Vianópolis, Betim",1,1,1,FALSE,TRUE,2024-03-23,3 uma fonte,3 uma fonte
 Santa Luzia,"Vila Nova Esperança, Santa Luzia",2,1,1,FALSE,TRUE,2026-02-26,3 uma fonte,3 uma fonte

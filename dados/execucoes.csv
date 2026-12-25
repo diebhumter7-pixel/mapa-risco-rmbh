@@ -12,3 +12,15 @@ quando,robo,status,linhas,obs
 2026-12-25 17:34:07,eventos,ok,5,
 2026-12-25 17:34:08,gerar_mapa,ok,224,
 2026-12-25 17:36:53,eventos,ok,5,
+2026-12-25 17:38:08,mapa,ok,1606,
+2026-12-25 17:40:28,avisos_inmet,falha,0,fonte nao respondeu: apiprevmet3.inmet.gov.br
+2026-12-25 17:47:32,temperatura,ok,37298,
+2026-12-25 17:47:37,cemaden,ok,87,
+2026-12-25 18:00:45,google_noticias,ok,1650,
+2026-12-25 18:22:56,diarios_oficiais,falha,0,muitas falhas: 68
+2026-12-25 18:28:26,prefeituras,ok,1,
+2026-12-25 18:30:07,defesa_civil_mg,ok,1,
+2026-12-25 18:30:53,lugares,ok,26,
+2026-12-25 18:30:54,criticidade,ok,309,
+2026-12-25 18:30:54,eventos,ok,308,
+2026-12-25 18:30:55,gerar_mapa,ok,236,

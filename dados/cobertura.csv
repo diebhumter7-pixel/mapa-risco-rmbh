@@ -1,35 +1,35 @@
 municipio,avisos,dias_temperatura,noticias,diarios,pontos_automaticos,leituras_chuva,decretos,redes_sociais,noticias_citam_cidade
-Baldim,0,0,1,0,0,0,0,0,0
-Belo Horizonte,0,0,71,0,0,3,0,0,17
-Betim,0,0,8,0,0,12,0,0,2
-Brumadinho,0,0,3,0,0,4,0,0,1
-Caeté,0,0,3,0,0,3,0,0,0
-Capim Branco,0,0,5,0,0,0,0,0,0
-Confins,0,0,1,0,0,0,0,0,0
-Contagem,0,0,26,0,0,5,0,0,2
-Esmeraldas,0,0,6,0,0,4,0,0,1
-Florestal,0,0,0,0,0,2,0,0,0
-Ibirité,0,0,2,0,0,1,0,0,0
-Igarapé,0,0,3,0,0,3,0,0,0
-Itaguara,0,0,0,0,0,0,0,0,0
-Itatiaiuçu,0,0,0,0,0,0,0,0,0
-Jaboticatubas,0,0,0,0,0,1,0,0,0
-Juatuba,0,0,0,0,0,3,0,0,0
-Lagoa Santa,0,0,6,0,0,0,0,0,1
-Mário Campos,0,0,3,0,0,0,0,0,0
-Mateus Leme,0,0,1,0,0,0,0,0,0
-Matozinhos,0,0,16,0,0,3,0,0,0
-Nova Lima,0,0,19,0,0,3,0,0,4
-Nova União,0,0,4,0,0,0,0,0,0
-Pedro Leopoldo,0,0,18,0,1,1,0,0,0
-Raposos,0,0,0,0,0,0,0,0,0
-Ribeirão das Neves,0,0,16,0,0,2,0,0,2
-Rio Acima,0,0,5,0,0,1,0,0,0
-Rio Manso,0,0,4,0,0,0,0,0,0
-Sabará,0,0,3,0,0,5,0,0,1
-Santa Luzia,0,0,14,0,0,5,0,0,0
-São Joaquim de Bicas,0,0,6,0,0,0,0,0,0
-São José da Lapa,0,0,18,0,0,0,0,0,1
-Sarzedo,0,0,0,0,0,3,0,0,0
-Taquaraçu de Minas,0,0,5,0,0,0,0,0,0
-Vespasiano,0,0,7,0,0,1,0,0,0
+Baldim,0,1096,2,0,0,0,0,0,0
+Belo Horizonte,0,1096,446,0,15,6,0,0,107
+Betim,0,1096,99,0,0,24,0,0,62
+Brumadinho,0,1096,29,0,0,8,0,0,14
+Caeté,0,1096,12,0,0,6,0,0,3
+Capim Branco,0,1096,24,0,0,0,0,0,1
+Confins,0,1096,17,0,0,0,0,0,1
+Contagem,0,1096,167,0,4,10,0,0,68
+Esmeraldas,0,1096,23,0,0,8,0,0,2
+Florestal,0,1096,20,0,0,4,0,0,14
+Ibirité,0,1096,36,0,0,2,0,0,15
+Igarapé,0,1096,18,0,0,6,0,0,10
+Itaguara,0,1096,4,0,0,0,0,0,1
+Itatiaiuçu,0,1096,8,0,0,0,0,0,3
+Jaboticatubas,0,1096,12,0,0,2,0,0,5
+Juatuba,0,1096,11,0,0,6,0,0,1
+Lagoa Santa,0,1096,65,0,0,0,0,0,12
+Mário Campos,0,1096,19,0,0,0,0,0,0
+Mateus Leme,0,1096,22,0,0,0,0,0,0
+Matozinhos,0,1096,37,0,0,6,0,0,5
+Nova Lima,0,1096,115,0,0,6,0,0,25
+Nova União,0,1096,33,0,0,0,0,0,1
+Pedro Leopoldo,0,1096,58,0,2,2,0,0,5
+Raposos,0,1096,23,0,0,0,0,0,9
+Ribeirão das Neves,0,1096,61,0,0,4,0,0,10
+Rio Acima,0,1096,24,0,0,2,0,0,3
+Rio Manso,0,1096,30,0,0,0,0,0,3
+Sabará,0,1096,67,0,4,10,0,0,45
+Santa Luzia,0,1096,89,0,1,10,0,0,20
+São Joaquim de Bicas,0,1096,45,0,0,0,0,0,1
+São José da Lapa,0,1096,63,0,0,0,0,0,1
+Sarzedo,0,1096,7,0,0,6,0,0,1
+Taquaraçu de Minas,0,1096,38,0,0,0,0,0,1
+Vespasiano,0,1096,45,0,0,2,0,0,12
