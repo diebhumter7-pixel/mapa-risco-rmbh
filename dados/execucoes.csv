@@ -1,0 +1,13 @@
+quando,robo,status,linhas,obs
+2026-12-25 17:18:11,mapa,ok,1606,
+2026-12-25 17:21:47,avisos_inmet,falha,0,fonte nao respondeu: apiprevmet3.inmet.gov.br
+2026-12-25 17:22:24,temperatura,falha,0,fonte nao respondeu: servicodados.ibge.gov.br
+2026-12-25 17:22:28,cemaden,ok,87,
+2026-12-25 17:23:48,google_noticias,ok,390,
+2026-12-25 17:24:25,diarios_oficiais,falha,0,fonte nao respondeu: servicodados.ibge.gov.br
+2026-12-25 17:33:55,prefeituras,ok,1,
+2026-12-25 17:34:03,defesa_civil_mg,ok,0,
+2026-12-25 17:34:06,lugares,ok,1,
+2026-12-25 17:34:06,criticidade,ok,300,
+2026-12-25 17:34:07,eventos,ok,5,
+2026-12-25 17:34:08,gerar_mapa,ok,224,

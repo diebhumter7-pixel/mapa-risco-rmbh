@@ -1,0 +1,14 @@
+classe,camada,geometria,com_link,n
+estacao,cemaden_estacoes_chuva privado,ponto,TRUE,87
+estacao,inmet_estacoes_chuva privado,ponto,TRUE,4
+exposicao_historica,IBGE BATER 2018 exposicao historica privado,mancha,TRUE,507
+lista_oficial,listas_oficiais privado,mancha,TRUE,68
+lista_oficial,listas_oficiais privado,ponto,TRUE,31
+ocorrencia,Camada sem título,ponto,TRUE,1
+ocorrencia,RMBH 34 nova rodada privado,ponto,TRUE,123
+ocorrencia,RMBH API e relato privado,mancha,TRUE,2
+ocorrencia,RMBH API e relato privado,ponto,TRUE,29
+ocorrencia,RMBH alagamentos expandido privado,mancha,TRUE,20
+ocorrencia,RMBH alagamentos expandido privado,ponto,TRUE,37
+ocorrencia,importar-mymaps-rmbh.csv,ponto,TRUE,22
+risco_mapeado,contagem_risco_hidrologico_modelado privado,mancha,TRUE,675
