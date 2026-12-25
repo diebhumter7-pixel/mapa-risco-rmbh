@@ -1,0 +1,22 @@
+name: Diagnostico das fontes
+on: workflow_dispatch
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Testar
+        run: |
+          for u in \
+            "https://apiprevmet3.inmet.gov.br/avisos/rss" \
+            "https://servicodados.ibge.gov.br/api/v1/localidades/estados/31/municipios" \
+            "https://api.open-meteo.com/v1/forecast?latitude=-19.7&longitude=-43.9&daily=temperature_2m_max&forecast_days=1" \
+            "https://archive-api.open-meteo.com/v1/archive?latitude=-19.7&longitude=-43.9&start_date=2025-01-01&end_date=2025-01-02&daily=temperature_2m_max" \
+            "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3106200&size=1" \
+            "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3106200&size=1" \
+            "https://raw.githubusercontent.com/kelvins/municipios-brasileiros/main/csv/municipios.csv" \
+            "https://www.vespasiano.mg.gov.br" ; do
+            echo "== $u"
+            curl -sS -L -o /tmp/r --max-time 40 -w "http %{http_code} tempo %{time_total}s bytes %{size_download}\n" "$u" || true
+            head -c 200 /tmp/r; echo; rm -f /tmp/r
+          done
