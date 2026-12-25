@@ -41,4 +41,7 @@ Todo dia às 7h23. De outubro a março, também às 18h23. O GitHub pode atrasar
 
 ## Limites
 - Temperatura é estimativa de modelo no centro da cidade, não medição no bairro.
+- O INMET recusa a conexão vinda do GitHub (teste de 25/12/2026). Os avisos dele não entram pela coleta automática.
+- O Querido Diário (diários oficiais) estava fora do ar no teste de 25/12/2026.
+- Das notícias do Google só fica o título que cita a cidade, Belo Horizonte ou Minas. Pode sobrar matéria de outro lugar, por isso o status é "revisar".
 - As faixas de calor são do protocolo de Belo Horizonte. Nas outras cidades servem só para comparar.

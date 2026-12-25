@@ -32,7 +32,8 @@ jobs:
           MAPA_ID: ${{ secrets.MAPA_ID }}
         continue-on-error: true
       - id: avisos
-        run: Rscript scripts/avisos_inmet.R
+        # O INMET recusa a conexao vinda do GitHub. Fica registrado, sem derrubar a execucao.
+        run: Rscript scripts/avisos_inmet.R || echo "::warning::INMET nao respondeu ao GitHub"
         continue-on-error: true
       - id: temperatura
         run: Rscript scripts/temperatura.R
