@@ -22,4 +22,6 @@ if (sys.nframe() == 0) rodar("lugares", function() {
     if (!is.null(g)) ca <- bind_rows(ca, tibble(k = novo$k[i], lat = as.character(g[1]), lon = as.character(g[2]))) }
   write_csv(ca, arq, na = "")
   r <- inner_join(n, filter(ca, !is.na(lat)), by = "k") |> transmute(classe = "automatico", municipio, camada = fonte, nome = paste0(lugar, ", ", municipio, " - ", data), data, geometria = "ponto", lon, lat, link, veiculo, titulo)
+  # Pontos conferidos e reprovados nao voltam.
+  if (file.exists("dados/descartados.csv")) r <- filter(r, !link %in% read_csv("dados/descartados.csv", col_types = cols(.default = "c"))$link)
   write_csv(r, "dados/pontos_automaticos.csv", na = ""); nrow(r) })
