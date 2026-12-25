@@ -45,7 +45,7 @@ jobs:
         run: Rscript scripts/google_noticias.R
         continue-on-error: true
       - id: diarios_oficiais
-        run: Rscript scripts/diarios_oficiais.R
+        run: Rscript scripts/diarios_oficiais.R || echo "::warning::Querido Diario nao respondeu"
         continue-on-error: true
       - id: prefeituras
         run: Rscript scripts/prefeituras.R

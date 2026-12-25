@@ -8,12 +8,14 @@ ler_diario <- function(j, m) { g <- j$gazettes; if (is.null(g) || !length(g)) re
     calor = stri_detect_regex(norm(tr), "onda de calor|calor extremo|altas temperaturas"),
     chuva = stri_detect_regex(norm(tr), "alaga|inunda|enchente|desliza|chuva"), status = "conferir no diario", coletado = agora()) }
 if (sys.nframe() == 0) rodar("diarios_oficiais", function() {
-  co <- coords(); falhas <- 0; r <- list()
+  co <- coords(); falhas <- 0; seguidas <- 0; r <- list()
   qs <- c('"situação de emergência" | "calamidade pública"', '"onda de calor" | alagamento | inundação')
   for (i in seq_len(nrow(co))) for (q in qs) {
     u <- paste0("https://api.queridodiario.ok.org.br/gazettes?territory_ids=", co$ibge[i], "&querystring=", URLencode(q, reserved = TRUE),
       "&published_since=", DESDE, "&size=100&excerpt_size=400&number_of_excerpts=2&sort_by=descending_date")
-    r[[length(r) + 1]] <- tryCatch(ler_diario(fromJSON(baixar(u, tentativas = 2)), co$municipio[i]), error = function(e) { falhas <<- falhas + 1; NULL })
+    tryCatch({ j <- fromJSON(baixar(u, tentativas = 2)); seguidas <- 0; r[[length(r) + 1]] <- ler_diario(j, co$municipio[i]) },
+      error = function(e) { falhas <<- falhas + 1; seguidas <<- seguidas + 1 })
+    if (seguidas >= 6) stop("Querido Diario fora do ar: 6 falhas seguidas")
     Sys.sleep(1.5)
   }
   if (falhas > nrow(co)) stop("muitas falhas: ", falhas)

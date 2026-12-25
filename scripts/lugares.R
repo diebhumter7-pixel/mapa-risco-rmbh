@@ -4,7 +4,8 @@ source("scripts/comum.R")
 RX <- "(?:\\b(Rua|Avenida|Av\\.|Praça|Viaduto|Túnel)\\s+|\\b[Bb]airros?\\s+)((?:\\p{Lu}[\\p{L}]*\\.?|d[aeo]s?)(?:\\s+(?:\\p{Lu}[\\p{L}]*|d[aeo]s?\\b|[IVX]+))*)"
 achar_lugar <- function(t) { m <- stri_match_first_regex(t, RX); n <- stri_replace_last_regex(m[, 3], "(\\s+d[aeo]s?)+$", "")
   tipo <- stri_replace_first_fixed(m[, 2], "Av.", "Avenida"); r <- trimws(ifelse(is.na(tipo), n, paste(tipo, n)))
-  ifelse(is.na(n) | nchar(n) < 3 | norm(n) %in% norm(MUN$municipio), NA, r) }
+  # "bairros de Contagem" nao e nome de bairro.
+  ifelse(is.na(n) | nchar(n) < 3 | norm(n) %in% norm(MUN$municipio) | grepl("^d[aeo]s? ", n), NA, r) }
 geocodificar <- function(lugar, m) { Sys.sleep(1.2)
   j <- fromJSON(baixar(paste0("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=br&addressdetails=1&q=", URLencode(paste0(lugar, ", ", m, ", Minas Gerais"), reserved = TRUE)), tentativas = 2))
   if (!length(j)) return(c(NA, NA)); a <- j$address

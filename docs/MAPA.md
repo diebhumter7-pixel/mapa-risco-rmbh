@@ -86,3 +86,23 @@ Regra igual para as 34 cidades. São 299 locais: 11 recorrentes, 6 confirmados e
 **Confirmados:** Borba Gato (Sabará); Avenida Silviano Brandão (Belo Horizonte); Centro, Progresso, Progresso II e Pires (Brumadinho).
 
 Avenida longa conta como um local só. Mais documentação também pode significar mais imprensa na cidade.
+
+## Primeira coleta completa (25/12/2026)
+
+Período pedido: 25/12/2023 a 25/12/2026. Tudo abaixo é coleta automática e ainda não foi conferido um a um.
+
+| Fonte | Situação | O que trouxe |
+|---|---|---|
+| Mapa do My Maps | funcionou | 1.606 itens |
+| Temperatura (Open-Meteo) | funcionou | dia a dia, 34 cidades, 3 anos |
+| Google Notícias | funcionou | 1.767 notícias no filtro; 461 citam a cidade no título |
+| Cemaden | funcionou | só as últimas 24 horas |
+| Defesa Civil MG | funcionou | notícias gerais; quase nada cita cidade da RMBH |
+| Prefeituras | quase vazio | 1 item; 10 sites sem resposta |
+| INMET | falhou | o servidor recusa a conexão vinda do GitHub |
+| Diários oficiais (Querido Diário) | falhou | serviço com erro no dia; decretos não foram conferidos por robô |
+| Redes sociais | sem robô | só o que o Google indexa; o resto é preenchido à mão |
+
+Critérios dos eventos estimados: calor a partir de 35 °C e chuva a partir de 50 mm no dia, iguais para as 34 cidades. São valores de modelo, não de termômetro ou pluviômetro.
+
+O site da prefeitura de Vespasiano respondeu ao teste com a página "Serviço suspenso".
