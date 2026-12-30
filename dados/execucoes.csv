@@ -138,3 +138,15 @@ quando,robo,status,linhas,obs
 2026-12-29 23:10:08,criticidade,ok,304,
 2026-12-29 23:10:09,eventos,ok,332,
 2026-12-29 23:10:10,gerar_mapa,ok,231,
+2026-12-30 14:48:03,mapa,ok,1612,
+2026-12-30 14:51:38,avisos_inmet,falha,0,fonte nao respondeu: apiprevmet3.inmet.gov.br
+2026-12-30 14:52:03,temperatura,ok,238,
+2026-12-30 14:52:07,cemaden,ok,87,
+2026-12-30 14:53:28,google_noticias,ok,326,
+2026-12-30 14:55:25,diarios_oficiais,falha,0,Querido Diario fora do ar: 6 falhas seguidas
+2026-12-30 15:01:04,prefeituras,ok,1,
+2026-12-30 15:02:45,defesa_civil_mg,ok,0,
+2026-12-30 15:02:46,lugares,ok,21,
+2026-12-30 15:02:47,criticidade,ok,304,
+2026-12-30 15:02:48,eventos,ok,333,
+2026-12-30 15:02:49,gerar_mapa,ok,231,
